@@ -56,6 +56,33 @@ cv:
         summary: Conducted research on controllable video generation, texture generation, 3D generation, and multimodal reasoning.
 
     Publications:
+      - title: "Seg3DParts: Segmentation-Grounded Controllable Part-Level 3D Generation"
+        authors:
+          - Jiantao Lin
+          - Meixi Chen
+          - Yingjie Xu
+          - Chenbo Fu
+          - Leyi Wu
+          - Hao Chen
+          - Yinchuan Li
+          - Ying-Cong Chen
+        publisher: NeurIPS2026
+        releaseDate: 2026
+        url: https://openreview.net/forum?id=l2ZdxpKi1O
+        summary: Accepted to NeurIPS 2026.
+
+      - title: "Motion Forcing: Decoupling Ego and Object Motion via Sparse Inputs for Structured Video Generation"
+        authors:
+          - Tianshuo Xu
+          - Zhifei Chen
+          - Leyi Wu
+          - Hao Lu
+          - Yingcong Chen
+        publisher: NeurIPS2026
+        releaseDate: 2026
+        url: https://openreview.net/forum?id=TAxfuYvzVo
+        summary: Accepted to NeurIPS 2026.
+
       - title: "RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes"
         authors:
           - Leyi Wu

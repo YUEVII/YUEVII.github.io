@@ -9,6 +9,7 @@ description: Download or preview my latest CV.
 ---
 
 <div class="mb-4">
+  <a class="btn btn-sm z-depth-0" href="/assets/html/Leyi_Wu_Resume.html" target="_blank" rel="noopener">View HTML</a>
   <a class="btn btn-sm z-depth-0" href="/assets/pdf/Leyi_Wu_CV.pdf" target="_blank" rel="noopener">Open PDF</a>
   <a class="btn btn-sm z-depth-0" href="/assets/pdf/Leyi_Wu_CV.pdf" download>Download</a>
 </div>
