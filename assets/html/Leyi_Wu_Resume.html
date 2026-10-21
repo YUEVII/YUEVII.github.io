@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leyi Wu Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #17212f;
+      background: #e8edf2;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+      font-size: 8.9pt;
+      line-height: 1.34;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      padding: 11.5mm 13mm 10.5mm;
+      background: #ffffff;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    .top-rule {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4.5mm;
+      background: linear-gradient(90deg, #18344a 0%, #2a9d8f 66%, #e76f51 100%);
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1.05fr 1.4fr;
+      gap: 8mm;
+      align-items: end;
+      padding-top: 4mm;
+      padding-bottom: 4.5mm;
+      border-bottom: 1.2pt solid #d8e0e6;
+    }
+
+    h1 {
+      margin: 0;
+      color: #13293d;
+      font-size: 29pt;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .cn-name {
+      margin-left: 2mm;
+      color: #667485;
+      font-size: 13pt;
+      font-weight: 600;
+    }
+
+    .tagline {
+      margin-top: 2mm;
+      color: #2f475c;
+      font-size: 9.6pt;
+      font-weight: 700;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 1.4mm 4mm;
+      color: #3d4c5d;
+      font-size: 8.4pt;
+      line-height: 1.2;
+      text-align: right;
+    }
+
+    .summary {
+      margin-top: 4mm;
+      display: grid;
+      grid-template-columns: 27mm 1fr;
+      gap: 4mm;
+      padding: 3.2mm 0;
+      border-bottom: 1pt solid #e4e9ee;
+    }
+
+    .summary-label {
+      color: #2a9d8f;
+      font-size: 7.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .9pt;
+    }
+
+    .summary-text {
+      color: #263747;
+      font-size: 8.7pt;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 61mm 1fr;
+      gap: 7mm;
+      margin-top: 4.8mm;
+    }
+
+    .main {
+      min-width: 0;
+    }
+
+    .sidebar {
+      padding-right: 5mm;
+      border-right: 1pt solid #e2e8ee;
+    }
+
+    section {
+      margin-bottom: 4.5mm;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+      margin: 0 0 2.4mm;
+      color: #18344a;
+      font-size: 8.8pt;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: .75pt;
+    }
+
+    h2::before {
+      content: "";
+      width: 3.2mm;
+      height: 3.2mm;
+      border-radius: 50%;
+      background: #2a9d8f;
+      display: inline-block;
+    }
+
+    .entry {
+      margin-bottom: 3.2mm;
+    }
+
+    .entry-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3mm;
+      align-items: baseline;
+      margin-bottom: .7mm;
+    }
+
+    .title {
+      color: #13293d;
+      font-weight: 800;
+      font-size: 9pt;
+    }
+
+    .meta {
+      color: #657385;
+      font-size: 7.5pt;
+      white-space: nowrap;
+    }
+
+    .sub {
+      color: #33475b;
+      font-size: 8.2pt;
+      font-weight: 650;
+      margin-bottom: 1.2mm;
+    }
+
+    ul {
+      margin: 1mm 0 0 0;
+      padding-left: 4mm;
+    }
+
+    li {
+      margin: 0 0 1mm;
+      padding-left: .5mm;
+    }
+
+    .compact li {
+      margin-bottom: .65mm;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4mm;
+      margin-top: 1.2mm;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 1mm 1.8mm;
+      color: #18344a;
+      background: #eef6f5;
+      border: 0.7pt solid #cfe5e1;
+      border-radius: 2mm;
+      font-size: 7.3pt;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .highlight {
+      color: #0c766e;
+      font-weight: 850;
+    }
+
+    .venue {
+      color: #b5533b;
+      font-weight: 850;
+      white-space: nowrap;
+    }
+
+    .paper {
+      margin-bottom: 2.2mm;
+      padding-bottom: 2.1mm;
+      border-bottom: 1pt solid #edf1f4;
+    }
+
+    .paper:last-child {
+      border-bottom: 0;
+    }
+
+    .paper-title {
+      color: #13293d;
+      font-size: 8.35pt;
+      font-weight: 800;
+    }
+
+    .paper-meta {
+      margin-top: .5mm;
+      color: #536273;
+      font-size: 7.45pt;
+    }
+
+    .metric {
+      display: grid;
+      grid-template-columns: 8mm 1fr;
+      gap: 2.2mm;
+      margin-bottom: 2mm;
+      align-items: baseline;
+    }
+
+    .metric-num {
+      color: #2a9d8f;
+      font-size: 13pt;
+      line-height: 1;
+      font-weight: 900;
+      text-align: right;
+    }
+
+    .metric-text {
+      color: #33475b;
+      font-size: 7.8pt;
+    }
+
+    .footer-note {
+      position: absolute;
+      right: 13mm;
+      bottom: 6.5mm;
+      color: #8a96a3;
+      font-size: 6.8pt;
+    }
+
+    .page-title {
+      margin: 6mm 0 4mm;
+      color: #13293d;
+      font-size: 18pt;
+      font-weight: 850;
+      border-bottom: 1.2pt solid #d8e0e6;
+      padding-bottom: 2.8mm;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7mm;
+    }
+
+    .publication-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm 7mm;
+    }
+
+    .publication-grid .paper {
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .sidebar .entry-head {
+      grid-template-columns: 1fr;
+      gap: .7mm;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4mm;
+    }
+
+    .impact-grid .metric {
+      display: block;
+    }
+
+    .impact-grid .metric-num {
+      text-align: left;
+      margin-bottom: 1.5mm;
+    }
+
+    .award-grid {
+      display: grid;
+      grid-template-columns: 11mm 1fr;
+      gap: 1.2mm 2.5mm;
+      align-items: baseline;
+    }
+
+    .year {
+      color: #2a9d8f;
+      font-size: 7.5pt;
+      font-weight: 850;
+    }
+
+    .award-text {
+      color: #273849;
+      font-size: 7.85pt;
+    }
+
+    .dense {
+      font-size: 7.82pt;
+      line-height: 1.28;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .page {
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <div class="top-rule"></div>
+    <header>
+      <div>
+        <h1>Leyi Wu <span class="cn-name">吴乐毅</span></h1>
+        <div class="tagline">Fourth-year Undergraduate Student | Computer Vision, Generative Models, Embodied AI</div>
+      </div>
+      <div class="contact">
+        <span>Shenzhen, China</span>
+        <span><a href="tel:+8613607637321">(+86) 13607637321</a></span>
+        <span><a href="mailto:lwu398@connect.hkust-gz.edu.cn">lwu398@connect.hkust-gz.edu.cn</a></span>
+        <span><a href="https://yuevii.github.io/">Personal Page</a></span>
+        <span><a href="https://github.com/YUEVII">Github</a></span>
+      </div>
+    </header>
+
+    <div class="summary">
+      <div class="summary-label">Profile</div>
+      <div class="summary-text">
+        Fourth-year undergraduate student at HKUST(GZ) majoring in Artificial Intelligence with research experience across video generation, 3D generation, rendering, VLM reasoning, and embodied AI. Co-author of works accepted to <span class="highlight">NeurIPS 2026</span>, <span class="highlight">ECCV 2026</span>, <span class="highlight">ICLR 2026</span>, and <span class="highlight">CVPR 2025</span>; ICPC Asia-East Continent Final gold medalist and EgoCross Challenge dual-track champion.
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <section>
+          <h2>Education</h2>
+          <div class="entry">
+            <div class="entry-head">
+              <div class="title">The Hong Kong University of Science and Technology (Guangzhou)</div>
+              <div class="meta">Aug. 2023 - Present</div>
+            </div>
+            <div class="sub">B.Eng. in Artificial Intelligence</div>
+            <ul class="compact">
+              <li>GPA: <strong>3.7 / 4.3</strong></li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Research Focus</h2>
+          <div class="pill-row">
+            <span class="pill">Video Generation</span>
+            <span class="pill">3D Generation</span>
+            <span class="pill">Texture Synthesis</span>
+            <span class="pill">VLM Reasoning</span>
+            <span class="pill">Embodied AI</span>
+            <span class="pill">Robotics Control</span>
+          </div>
+        </section>
+
+      </aside>
+
+      <main class="main">
+        <section>
+          <h2>Research Experience</h2>
+          <div class="entry">
+            <div class="entry-head">
+              <div class="title">Undergraduate Researcher, Prof. Ying-Cong Chen's Lab</div>
+              <div class="meta">2024 - Present</div>
+            </div>
+            <div class="sub">Generative models for controllable video, 3D assets, rendering, and visual understanding</div>
+            <ul>
+              <li>Contribute to diffusion-based rendering, 3D/texture generation, controllable video generation, video-model evaluation, and mechanistic analysis of video generation as world models.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div class="title">Research Intern, KnowinAI</div>
+              <div class="meta">Sep. 2025 - Present</div>
+            </div>
+            <div class="sub">Robotic garment folding under complex dynamic visual interference</div>
+            <ul>
+              <li>Led a real-world robotic folding system under dynamic screen backgrounds and complex colored lighting, integrating visual perception with manipulation control.</li>
+              <li>Validated stable folding of short- and long-sleeve garments in high-interference scenes; prepared the system for public demonstration at FAIR Plus robotics event.</li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+        <section>
+          <h2>Selected Publications</h2>
+          <div class="publication-grid">
+          <div class="paper">
+            <div class="paper-title"><a href="https://openreview.net/forum?id=l2ZdxpKi1O">Seg3DParts: Segmentation-Grounded Controllable Part-Level 3D Generation</a></div>
+            <div class="paper-meta"><span class="venue">NeurIPS 2026</span> | Jiantao Lin*, Meixi Chen*, Yingjie Xu*, Chenbo Fu, <strong>Leyi Wu</strong>, Hao Chen, Yinchuan Li, Ying-Cong Chen.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://openreview.net/forum?id=TAxfuYvzVo">Motion Forcing: Decoupling Ego and Object Motion via Sparse Inputs for Structured Video Generation</a></div>
+            <div class="paper-meta"><span class="venue">NeurIPS 2026</span> | Tianshuo Xu, Zhifei Chen, <strong>Leyi Wu</strong>, Hao Lu, Yingcong Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2510.14588">STANCE: Motion Coherent Video Generation Via Sparse-to-Dense Anchored Encoding</a></div>
+            <div class="paper-meta"><span class="venue">ECCV 2026</span> | Zhifei Chen*, Tianshuo Xu*, <strong>Leyi Wu*</strong>, Luozhou Wang, Dongyu Yan, Zihan You, Wenting Luo, Guo Zhang, Yingcong Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2606.00828">RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes</a></div>
+            <div class="paper-meta"><span class="venue">Under Review</span> | <strong>Leyi Wu*</strong>, Yifan Zhao*, Jinjie Zhang*, Suzeyu Chen*, Wosong Chen, Zhifei Chen, Tianshuo Xu, Qingchun He, Hongxin Hu, Haojian Huang, Yangkai Wei, Wenqian Li, Yinchuan Li, Ying-Cong Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2604.15299">AnimationBench: Are Video Models Good at Character-Centric Animation?</a></div>
+            <div class="paper-meta"><span class="venue">Under Review</span> | <strong>Leyi Wu*</strong>, Pengjun Fang*, Kai Sun*, Yazhou Xing&dagger;, Yinwei Wu, Songsong Wang, Ziqi Huang, Dan Zhou, Yingqing He, Ying-Cong Chen, Qifeng Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2506.02620">FlexPainter: Flexible and Multi-View Consistent Texture Generation</a></div>
+            <div class="paper-meta"><span class="venue">Under Review</span> | Dongyu Yan*, <strong>Leyi Wu*</strong>, Jiantao Lin, Luozhou Wang, Tianshuo Xu, Zhifei Chen, Zhen Yang, Lie Xu, Shunsi Zhang, Yingcong Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2412.15050">Uni-Renderer: Unifying Rendering and Inverse Rendering Via Dual Stream Diffusion</a></div>
+            <div class="paper-meta"><span class="venue">CVPR 2025</span> | Zhifei Chen*, Tianshuo Xu*, Wenhang Ge*, <strong>Leyi Wu</strong>, Dongyu Yan, Jing He, Luozhou Wang, Lu Zeng, Shunsi Zhang, Yingcong Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2510.13745">UniCalli: A Unified Diffusion Framework for Column-Level Generation and Recognition of Chinese Calligraphy</a></div>
+            <div class="paper-meta"><span class="venue">ICLR 2026</span> | Tianshuo Xu, Kai Wang, Zhifei Chen, <strong>Leyi Wu</strong>, Tianshui Wen, Fei Chao, Yingcong Chen&dagger;.</div>
+          </div>
+          <div class="paper">
+            <div class="paper-title"><a href="https://arxiv.org/abs/2503.01370">Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation</a></div>
+            <div class="paper-meta"><span class="venue">CVPR 2025</span> | Jiantao Lin*, Xin Yang*, Meixi Chen*, Yingjie Xu, Dongyu Yan, <strong>Leyi Wu</strong>, Xinli Xu, Lie Xu, Shunsi Zhang, Yingcong Chen&dagger;.</div>
+          </div>
+          </div>
+          <div class="paper-meta">* Equal contribution. &dagger; Corresponding author.</div>
+        </section>
+  </article>
+
+  <article class="page">
+    <div class="top-rule"></div>
+    <div class="page-title">Publications, Honors, and Activities</div>
+
+        <section>
+          <h2>Selected Impact</h2>
+          <div class="impact-grid">
+          <div class="metric">
+            <div class="metric-num">6</div>
+            <div class="metric-text">papers accepted at top-tier venues: NeurIPS, ECCV, ICLR, and CVPR.</div>
+          </div>
+          <div class="metric">
+            <div class="metric-num">5</div>
+            <div class="metric-text">ICPC/CCPC medals across Asia-level and national contests.</div>
+          </div>
+          <div class="metric">
+            <div class="metric-num">1st</div>
+            <div class="metric-text">Dual-track global champion of the 1st Cross-Domain EgoCross Challenge at CVPR 2026; team leader of an all-undergraduate team.</div>
+          </div>
+          <div class="metric">
+            <div class="metric-num">1</div>
+            <div class="metric-text">2025 National Scholarship recipient, the only university-wide annual slot.</div>
+          </div>
+          <div class="metric">
+            <div class="metric-num">10</div>
+            <div class="metric-text">2026 Litchi Innovation Talent Scholarship recipient, selected from 10 university-wide annual slots.</div>
+          </div>
+          </div>
+        </section>
+
+    <section>
+      <h2>Additional Publications, Preprints, and Surveys</h2>
+      <div class="publication-grid">
+        <div class="paper">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2412.00547">Motion Dreamer: Boundary Conditional Motion Reasoning for Physically Coherent Video Generation</a></div>
+          <div class="paper-meta"><span class="venue">Preprint</span> | Tianshuo Xu*, Zhifei Chen*, <strong>Leyi Wu</strong>, Hao Lu, Yuying Chen, Lihui Jiang, Bingbing Liu, Yingcong Chen&dagger;.</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2610.21882">Anvil: Scaling Embodied Spatial Intelligence through Knowledge Recirculation</a></div>
+          <div class="paper-meta"><span class="venue">Under Review, 2026</span> | Weilin Ruan, Bohan Zhou, Jinghao Li, Yangkai Wei, Wenqian Li, Peiran Dong, Yingjie Xu, <strong>Leyi Wu</strong>, Haojian Huang, Binghui Xie, Han Yang, Kaiwen Zhou, Yinchuan Li, Ying-Cong Chen, James Cheng.</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">RoboAware: Learning to Coordinate Embodied Skills from Counterfactual Outcomes</div>
+          <div class="paper-meta"><span class="venue">Preprint, 2026</span> | Bohan Zhou, Xingbei Chen, Emily Huang, Weilin Ruan, Haojian Huang, Yehang Zhang, Zexi Li, Wenqian Li, Qize Yu, Zetian Song, <strong>Leyi Wu</strong>, Jinghao Li, Mingxuan Song, Xinrun Xu, Zongyang Qiu, Yangkai Wei, Tianyi Zhang, Kaiwen Zhou, Yinchuan Li, James Cheng.</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2601.17067">A Mechanistic View on Video Generation as World Models: State and Dynamics</a></div>
+          <div class="paper-meta"><span class="venue">Survey, 2026</span> | Luozhou Wang*, Zhifei Chen*, Yihua Du, Dongyu Yan, Wenhang Ge, Guibao Shen, Xinli Xu, <strong>Leyi Wu</strong>, Man Chen, Tianshuo Xu, Peiran Ren, Xin Tao, Pengfei Wan, Yingcong Chen&dagger;.</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2609.36012">In-Context Learning for Robots: Methods and Applications</a></div>
+          <div class="paper-meta"><span class="venue">Survey, 2026</span> | Haojian Huang, Zexi Li, Junhao Guo, Yehang Zhang, Wenxuan Peng, Bohan Zhou, Weilin Ruan, <strong>Leyi Wu</strong>, Chenxu Wang, Jianchong Su, Binghui Xie, Wosong Chen, Yingjie Xu, Tianhao Zhou, Suzeyu Chen, Pukun Zhao, Jiaqi He, Xinyi Li, Runze Li, Peiran Dong, Shaoxiang Dang, Jing Huang, Yingbing Chen, Yifan Chang, Tianyi Zhang, Shiyuan Deng, Haozhi Wang, Yangkai Wei, Wenqian Li, Han Yang, Kaiwen Zhou, Huaping Liu, James Cheng, Rui Shao, Donglin Wang, Yaochu Jin, Jianye Hao, Ying-Cong Chen, Yinchuan Li.</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">The First EgoCross Challenge at EgoVis 2026: Cross-Domain Egocentric Video Question Answering</div>
+          <div class="paper-meta"><span class="venue">Challenge Report, 2026</span> | Yuqian Fu, Tianwen Qian, Yanjun Li, Yu Li, Kunyu Peng, Xu Zheng, Yongqin Xian, Alessio Tonioni, Yanwei Fu, Xiaoling Wang, Danda Paudel, Federico Tombari, Luc Van Gool, <strong>Leyi Wu</strong>, Yifan Zhao, Jinjie Zhang, Yinchuan Li, Yingcong Chen, Zixu Li, Zhiwei Chen, Zhiheng Fu, Wenbo Wang, Yupeng Hu, Weili Guan, Liqiang Nie, Takuya Murakawa, Toru Tamaki, Yi Wen, Zhenglin Du, Zhengyang Li, Lingling Li, Licheng Jiao, Wenping Ma.</div>
+        </div>
+      </div>
+      <div class="paper-meta">* Equal contribution. &dagger; Corresponding author.</div>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2>Honors and Scholarships</h2>
+        <div class="award-grid">
+          <div class="year">2025</div>
+          <div class="award-text"><strong>National Scholarship</strong>, the only university-wide annual slot, awarded for academic excellence, research achievements, competitions, and service.</div>
+          <div class="year">2026</div>
+          <div class="award-text"><strong>Litchi Innovation Talent Scholarship</strong>, HKUST(GZ), selected from 10 university-wide annual slots.</div>
+          <div class="year">2023-25</div>
+          <div class="award-text"><strong>Dean's List Award</strong> for Fall 2023-2024, Spring 2024-2025, and Fall 2024-2025.</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Programming Competitions and Challenges</h2>
+        <div class="award-grid">
+          <div class="year">2026</div>
+          <div class="award-text"><strong>Dual-Track Champion</strong>, <a href="https://egocross-benchmark.github.io/">1st Cross-Domain EgoCross Challenge</a> under the <a href="https://egovis.github.io/cvpr26/">3rd EgoVis Workshop</a> (CVPR 2026); global No. 1 in both tracks, team leader of an all-undergraduate team.</div>
+          <div class="year">2024</div>
+          <div class="award-text"><strong>Gold Medal</strong>, 16th place, Huawei Cup 2023 ICPC Asia-East Continent Final Contest.</div>
+          <div class="year">2023</div>
+          <div class="award-text"><strong>Silver Medal</strong>, ICPC Asia Hefei Regional Contest.</div>
+          <div class="year">2023</div>
+          <div class="award-text"><strong>Silver Medal</strong>, 48th ICPC Asia Regional Contest, Jinan Site.</div>
+          <div class="year">2023</div>
+          <div class="award-text"><strong>Silver Medal</strong>, China Collegiate Programming Contest, Shenzhen Site.</div>
+          <div class="year">2023</div>
+          <div class="award-text"><strong>Bronze Medal</strong>, China Collegiate Programming Contest, Harbin Site.</div>
+        </div>
+      </section>
+    </div>
+
+    <div class="two-col">
+
+      <section>
+        <h2>Research Communication</h2>
+        <div class="entry dense">
+          <ul>
+            <li>Research output was reposted by Hugging Face community influencer AK and received 10k+ impressions, reflecting active academic communication and community reach.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+  </article>
+</body>
+</html>
