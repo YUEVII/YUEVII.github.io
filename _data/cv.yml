@@ -56,6 +56,27 @@ cv:
         summary: Conducted research on controllable video generation, texture generation, 3D generation, and multimodal reasoning.
 
     Publications:
+      - title: "RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes"
+        authors:
+          - Leyi Wu
+          - Yifan Zhao
+          - Jinjie Zhang
+          - Suzeyu Chen
+          - Wosong Chen
+          - Zhifei Chen
+          - Tianshuo Xu
+          - Qingchun He
+          - Hongxin Hu
+          - Haojian Huang
+          - Yangkai Wei
+          - Wenqian Li
+          - Yinchuan Li
+          - Ying-Cong Chen
+        publisher: ICLR2027
+        releaseDate: 2027
+        url: https://arxiv.org/abs/2606.00828
+        summary: Benchmarking VLM robustness to physical visual stress in embodied scenes.
+
       - title: "Seg3DParts: Segmentation-Grounded Controllable Part-Level 3D Generation"
         authors:
           - Jiantao Lin
@@ -82,27 +103,6 @@ cv:
         releaseDate: 2026
         url: https://openreview.net/forum?id=TAxfuYvzVo
         summary: Accepted to NeurIPS 2026.
-
-      - title: "RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes"
-        authors:
-          - Leyi Wu
-          - Yifan Zhao
-          - Jinjie Zhang
-          - Suzeyu Chen
-          - Wosong Chen
-          - Zhifei Chen
-          - Tianshuo Xu
-          - Qingchun He
-          - Hongxin Hu
-          - Haojian Huang
-          - Yangkai Wei
-          - Wenqian Li
-          - Yinchuan Li
-          - Ying-Cong Chen
-        publisher: Under Review
-        releaseDate: 2026
-        url: https://arxiv.org/abs/2606.00828
-        summary: Benchmarking VLM robustness to physical visual stress in embodied scenes.
 
       - title: "STANCE: Motion Coherent Video Generation Via Sparse-to-Dense Anchored Encoding"
         authors:
